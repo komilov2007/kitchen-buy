@@ -1,0 +1,19 @@
+import React from 'react';
+import { products } from './data';
+import Card from './Card';
+
+export default function Hits() {
+  return (
+    <section className="mt-6">
+      {/* Container qo‘shildi */}
+      <div className="container mx-auto px-4">
+        <h2 className="text-lg font-semibold mb-3">Хиты продаж</h2>
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
+          {products.map((p) => (
+            <Card key={p.id} item={p} />
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
